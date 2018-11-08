@@ -14,4 +14,15 @@
 # 部署
 ### [方式一、Docker部署（推荐）](https://github.com/Ccapton/brook-web/wiki/Docker%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
 
-### [方式二、常规部署]()
+### [方式二、常规部署](https://github.com/Ccapton/brook-web/wiki/%E5%B8%B8%E8%A7%84%E9%83%A8%E7%BD%B2)
+
+# 开始访问
+
+### 请访问 http://主机ip:端口号 例如：
+
+> ##  http://123.123.123.123:5000 
+
+### 初始用户信息
+#### 初始账号 admin 
+
+#### 初始密码 admin

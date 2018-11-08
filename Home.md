@@ -11,6 +11,9 @@
 - 通过ps命令配合正则匹配搜素，实现对所有brook服务端口的状态监控
 - 服务端心跳地记录当前服务状态，客户端也心跳地发送http请求获取brook服务状态，从而保证客户端掌握brook服务的实时情况
 
+# 下载源码
+### https://github.com/Ccapton/brook-web/releases
+
 # 部署
 ### [方式一、Docker部署（推荐）](https://github.com/Ccapton/brook-web/wiki/Docker%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
 

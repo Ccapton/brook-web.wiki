@@ -12,7 +12,15 @@
 - 服务端心跳地记录当前服务状态，客户端也心跳地发送http请求获取brook服务状态，从而保证客户端掌握brook服务的实时情况
 
 # 下载源码
-### https://github.com/Ccapton/brook-web/releases
+- 通过wget下载最新版本zip格式的源码(保存为brook-web-master.zip)
+``` bash
+wget -O brook-web-master.zip https://github.com/Ccapton/brook-web/archive/master.zip
+```
+- 解压，并重命名为brook-web
+``` bash
+unzip brook-web-master.zip && mv brook-web-master brook-web
+```
+或者下载[稳定版](https://github.com/Ccapton/brook-web/releases)(请注意保存名和解压缩后的文件名)
 
 # 部署
 ### [方式一、Docker部署（推荐）](https://github.com/Ccapton/brook-web/wiki/Docker%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)

@@ -37,3 +37,4 @@ unzip brook-web-master.zip && mv brook-web-master brook-web
 #### 初始账号 admin 
 
 #### 初始密码 admin
+# [安全性说明](https://github.com/Ccapton/brook-web/wiki/%E5%AE%89%E5%85%A8%E6%80%A7%E8%AF%B4%E6%98%8E)

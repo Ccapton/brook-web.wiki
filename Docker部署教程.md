@@ -7,6 +7,17 @@
 docker run --net=host -v /root/brook-web:/root/brook-web -d capton/brook-web /bin/bash -c "python brook-web.py 5000"
 ```
 这里的第一个 /root/brook-web 是你将这个项目保存到本地的路径（按需求修改），：号后面第二个 /root/brook-web 是固定的路径（不要修改）
+#### 下载源码
+- cd 到 /root
+- 通过wget下载最新版本zip格式的源码(保存为brook-web-master.zip)
+``` bash
+wget -O brook-web-master.zip https://github.com/Ccapton/brook-web/archive/master.zip
+```
+- 解压，并重命名为brook-web
+``` bash
+unzip brook-web-master.zip && mv brook-web-master brook-web
+```
+或者下载[稳定版](https://github.com/Ccapton/brook-web/releases)(请注意保存名和解压缩后的文件名)
 
 **默认端口5000**
 若要修改服务端口，参考：

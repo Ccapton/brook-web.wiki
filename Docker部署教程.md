@@ -13,6 +13,10 @@ wget -O brook-web-master.zip https://github.com/Ccapton/brook-web/archive/master
 unzip brook-web-master.zip && mv brook-web-master brook-web
 ```
 或者下载[稳定版](https://github.com/Ccapton/brook-web/releases)(请注意保存名和解压缩后的文件名)
+- cd 到 brook-web，下载brook主程序
+``` bash
+python install-brook.py
+```
 
 ### 方式一、挂载本地brook-web项目运行镜像(先下载brook-web源码到服务器)
 ``` bash
